@@ -1,4 +1,4 @@
-# EdgeSense — Intelligent IoT Machine Health Monitoring System
+# EdgeSense — Intelligent IoT DC-Motors  Health Monitoring System
 
 **Project Name:** EdgeSense  
 **Project Title:** An Intelligent IoT-Based Machine Health Monitoring and Anomaly Detection System Using ESP32  
